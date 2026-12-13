@@ -1,4 +1,6 @@
-"""Your Wallet's One-Line Yelp Review of Your Spending."""
+"""Your Wallet's One-Line Yelp Review of Your Spending.
+
+Entry line for the make.fun bounty; run with python3 main.py."""
 
 LINE = "★★☆☆☆ — Opens me at 2 a.m. for 'one small thing,' then blames me for the subscription he hasn't opened since spring."
 
